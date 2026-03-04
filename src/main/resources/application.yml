@@ -1,0 +1,29 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:nearbyfriendsdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: false
+    defer-datasource-initialization: true
+  sql:
+    init:
+      mode: always
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+app:
+  geohash:
+    precision: 6
+  nearby:
+    radius-meters: 8000
+    default-ttl-seconds: 600
